@@ -1,0 +1,13 @@
+streamlit
+pymupdf
+scikit-learn
+numpy
+pandas
+rapidfuzz
+plotly
+google-genai
+pydantic
+fpdf2
+qrcode[pil]
+python-dotenv
+pytest
